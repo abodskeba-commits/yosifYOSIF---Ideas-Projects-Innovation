@@ -1,0 +1,332 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#11110f">
+<title>YOSIF | عالم الأعمال</title>
+
+<style>
+:root {
+  --bg:#11110f;
+  --panel:#1b1b18;
+  --panel2:#22221e;
+  --gold:#c5a978;
+  --text:#f3efe6;
+  --muted:#a5a093;
+  --line:#39372f;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:Tahoma,Arial,sans-serif;
+  line-height:1.8;
+}
+button{font:inherit;cursor:pointer}
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 6%;
+  border-bottom:1px solid var(--line);
+}
+.logo{
+  font-size:26px;
+  font-weight:900;
+  letter-spacing:3px;
+  color:var(--gold);
+  direction:ltr;
+}
+.logo span{color:white}
+.header-tag{font-size:12px;color:var(--muted)}
+main{max-width:1100px;margin:auto;padding:30px 18px 70px}
+.hero{
+  padding:35px 25px;
+  border:1px solid var(--line);
+  border-radius:18px;
+  background:
+  radial-gradient(ellipse at top left,#51432b55,transparent 65%),
+  linear-gradient(135deg,#25241f,#151512);
+}
+.eyebrow{color:var(--gold);font-size:13px}
+h1{font-size:clamp(30px,7vw,48px);line-height:1.5;margin:12px 0}
+h1 span{color:var(--gold)}
+p{color:var(--muted)}
+.hero p{max-width:600px}
+.section-title{margin:36px 0 15px;font-size:21px}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:15px;
+}
+.card{
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:16px;
+  padding:20px;
+  min-width:0;
+}
+.card-icon{font-size:28px;margin-bottom:10px}
+.card h3{margin:4px 0;font-size:19px}
+.card p{font-size:13px;margin:5px 0 16px}
+.btn{
+  border:1px solid var(--gold);
+  background:var(--gold);
+  color:#171510;
+  border-radius:9px;
+  padding:10px 15px;
+  font-weight:bold;
+  width:100%;
+}
+.btn.secondary{background:transparent;color:var(--gold)}
+.feature-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:12px;
+}
+.feature{
+  background:var(--panel);
+  border:1px solid var(--line);
+  padding:15px;
+  border-radius:12px;
+}
+.feature strong{display:block;color:var(--gold)}
+.feature small{color:var(--muted)}
+.page{display:none}
+.page.active{display:block}
+.back{
+  background:none;
+  color:var(--gold);
+  border:1px solid var(--line);
+  border-radius:8px;
+  padding:8px 14px;
+  margin-bottom:18px;
+}
+.list{padding:0;list-style:none}
+.list li{border-bottom:1px solid var(--line);padding:12px 0}
+footer{
+  text-align:center;
+  border-top:1px solid var(--line);
+  padding:25px;
+  color:var(--muted);
+  font-size:12px;
+}
+input,select{
+  width:100%;
+  padding:12px;
+  background:var(--bg);
+  color:var(--text);
+  border:1px solid var(--line);
+  border-radius:8px;
+  margin:7px 0 15px;
+  font:inherit;
+}
+label{font-size:13px;color:var(--muted)}
+.notice{font-size:12px;color:var(--muted);margin-top:15px}
+@media(max-width:650px){
+ .grid{grid-template-columns:1fr}
+ .feature-grid{grid-template-columns:repeat(2,1fr)}
+ header{padding:14px 18px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">YOSIF<span>.</span></div>
+  <div class="header-tag">عالم الأعمال والمشاريع</div>
+</header>
+
+<main>
+
+<section id="home" class="page active">
+  <div class="hero">
+    <div class="eyebrow">رحلتك نحو عالم الأعمال تبدأ من هنا</div>
+    <h1>ابنِ أعمالك.<br><span>اصنع مستقبلك.</span></h1>
+    <p>
+      عالم يجمع بين متعة إدارة الشركات والتخطيط للمشاريع الحقيقية.
+      ابدأ من الصفر، اتخذ قراراتك، واصنع قصتك التجارية.
+    </p>
+  </div>
+
+  <h2 class="section-title">اختر عالمك</h2>
+
+  <div class="grid">
+    <div class="card">
+      <div class="card-icon">🏙️</div>
+      <h3>عالم المحاكاة</h3>
+      <p>أسّس مشاريعك، أدر أموالك، نافس الشركات، وافتح إمبراطوريتك التجارية.</p>
+      <button class="btn" onclick="showPage('game')">دخول عالم المحاكاة ←</button>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">💼</div>
+      <h3>المشاريع الحقيقية</h3>
+      <p>خطط لمشروعك الواقعي، ادرس التكاليف، واختر الفرص المناسبة.</p>
+      <button class="btn secondary" onclick="showPage('real')">دخول المشاريع ←</button>
+    </div>
+  </div>
+
+  <h2 class="section-title">ماذا يقدم YOSIF؟</h2>
+
+  <div class="feature-grid">
+    <div class="feature"><strong>٠١</strong><small>إدارة الشركات</small></div>
+    <div class="feature"><strong>٠٢</strong><small>خريطة بغداد</small></div>
+    <div class="feature"><strong>٠٣</strong><small>الموظفون والرواتب</small></div>
+    <div class="feature"><strong>٠٤</strong><small>الموردون والمخزون</small></div>
+    <div class="feature"><strong>٠٥</strong><small>التمويل والقروض</small></div>
+    <div class="feature"><strong>٠٦</strong><small>التوسع والفروع</small></div>
+    <div class="feature"><strong>٠٧</strong><small>التقارير المالية</small></div>
+    <div class="feature"><strong>٠٨</strong><small>المنافسة والتحديات</small></div>
+    <div class="feature"><strong>٠٩</strong><small>شراء المشاريع</small></div>
+  </div>
+</section>
+
+<section id="game" class="page">
+  <button class="back" onclick="showPage('home')">→ الرئيسية</button>
+
+  <div class="hero">
+    <div class="eyebrow">محاكاة عالم الأعمال</div>
+    <h1>عالم <span>الأعمال</span></h1>
+    <p>ابدأ رحلتك التجارية من الصفر. كل قرار تتخذه يؤثر على مستقبلك داخل المحاكاة.</p>
+  </div>
+
+  <h2 class="section-title">ماذا تريد أن تفعل؟</h2>
+
+  <div class="grid">
+    <div class="card">
+      <div class="card-icon">🏢</div>
+      <h3>تأسيس مشروع</h3>
+      <p>ابدأ مشروعك الأول واختر نشاطك التجاري.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🗺️</div>
+      <h3>مدينة بغداد</h3>
+      <p>استكشف المناطق التجارية الحقيقية. الخريطة التفاعلية قيد التطوير.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🏬</div>
+      <h3>إدارة الفروع</h3>
+      <p>افتح فروعاً جديدة وأدر شركاتك.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">📉</div>
+      <h3>الأزمات والإفلاس</h3>
+      <p>واجه المخاطر وحاول إنقاذ مشاريعك.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🤝</div>
+      <h3>شراء مشروع</h3>
+      <p>استحوذ على مشاريع قائمة داخل المحاكاة.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🏆</div>
+      <h3>الإنجازات</h3>
+      <p>ارتقِ بمستواك وافتح إمكانيات جديدة.</p>
+    </div>
+  </div>
+
+  <p class="notice">هذه واجهة أولية؛ أنظمة اللعب والأموال والحفظ ستُبرمج في المراحل التالية.</p>
+</section>
+
+<section id="real" class="page">
+  <button class="back" onclick="showPage('home')">→ الرئيسية</button>
+
+  <div class="hero">
+    <div class="eyebrow">التخطيط للمشاريع الحقيقية</div>
+    <h1>مشروعك <span>الحقيقي</span></h1>
+    <p>خطط لمشروعك على أرض الواقع، وادرس احتياجاته قبل اتخاذ قرار الاستثمار.</p>
+  </div>
+
+  <h2 class="section-title">أدوات التخطيط</h2>
+
+  <div class="grid">
+    <div class="card">
+      <div class="card-icon">🧠</div>
+      <h3>المستشار الذكي</h3>
+      <p>اقتراح أفكار مشاريع بناءً على ميزانيتك واهتماماتك.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">📊</div>
+      <h3>دراسة الجدوى</h3>
+      <p>تقدير رأس المال والتكاليف والإيرادات المحتملة.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">📍</div>
+      <h3>اختيار الموقع</h3>
+      <p>التخطيط لاختيار موقع مناسب في بغداد.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">📦</div>
+      <h3>الموردون</h3>
+      <p>تنظيم احتياجات المشروع والمشتريات.</p>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:15px">
+    <h3>حساب أولي لميزانية مشروعك</h3>
+
+    <label for="budget">رأس المال بالدينار العراقي</label>
+    <input id="budget" type="number" min="0" placeholder="مثلاً ١٠٬٠٠٠٬٠٠٠">
+
+    <label for="projectType">نوع المشروع</label>
+    <select id="projectType">
+      <option value="مطعم">مطعم</option>
+      <option value="مقهى">مقهى</option>
+      <option value="متجر ملابس">متجر ملابس</option>
+      <option value="متجر إلكتروني">متجر إلكتروني</option>
+      <option value="مشروع آخر">مشروع آخر</option>
+    </select>
+
+    <button class="btn" onclick="estimate()">إنشاء ملخص أولي</button>
+
+    <p id="estimateResult" aria-live="polite"></p>
+    <p class="notice">هذا ملخص أولي وليس دراسة جدوى معتمدة أو ضماناً للربح.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  YOSIF | عالم الأعمال © ٢٠٢٦<br>
+  ابنِ مشروعك. طوّر أعمالك.
+</footer>
+
+<script>
+function showPage(id){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+function estimate(){
+  const budget=Number(document.getElementById('budget').value);
+  const type=document.getElementById('projectType').value;
+  const result=document.getElementById('estimateResult');
+
+  if(!Number.isFinite(budget)||budget<=0){
+    result.textContent='يرجى إدخال رأس مال صحيح.';
+    return;
+  }
+
+  result.textContent='مشروعك المقترح: '+type+
+    ' | رأس المال المدخل: '+
+    budget.toLocaleString('ar-IQ')+
+    ' دينار عراقي. هذه بداية التخطيط، وتحتاج إلى دراسة تكاليف فعلية.';
+}
+</script>
+
+</body>
+</html>
